@@ -41,5 +41,4 @@ URL의 `page` 파라미터를 기반으로 현재 페이지를 제어하며, 주
 <Pagination
   totalItems={100}
   itemsPerPage={10}
-  maxPageButtons={5}
 />
