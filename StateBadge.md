@@ -31,3 +31,6 @@
 <StateBadge status="declined" label="예약 거절" />
 <StateBadge status="canceled" label="예약 취소" />
 <StateBadge status="completed" label="체험 완료" />
+
+// 실제로는 data.status값이 들어가야 합니다.
+<StateBadge status={data.status} label="체험 완료" />
