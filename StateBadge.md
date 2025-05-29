@@ -32,5 +32,15 @@
 <StateBadge status="canceled" label="예약 취소" />
 <StateBadge status="completed" label="체험 완료" />
 
-// 실제로는 data.status값이 들어가야 합니다.
-<StateBadge status={data.status} label="체험 완료" />
+// 실제로는 status에는 data.status값이, label에는 맵핑한 값이 들어가야 합니다.
+const statusLabelMap: Record<ReservationStatus, string> = {
+  pending: '예약 완료',
+  confirmed: '예약 승인',
+  declined: '예약 거절',
+  canceled: '예약 취소',
+  completed: '체험 완료',
+};
+
+<StateBadge status={data.status} label={statusLabelMap[data.status]} />
+
+
