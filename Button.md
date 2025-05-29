@@ -30,9 +30,10 @@ interface ButtonProps {
 ---
 
 ## 🧾 사용 예시
+![image](https://github.com/user-attachments/assets/2ee6a2ec-e219-486d-9569-c33b23fa605f)
 
 ```tsx
-     <Button
+    <Button
       variant="secondary"
       isActive={true}
         icon={
