@@ -4,7 +4,6 @@ Welcome to the global-nomad wiki!
 
  - [[Pagination]]
  - [[StateBadge]]
- - [[Card]]
  - [[Modal]]
  - [[Search]]
  - [[Button]]
