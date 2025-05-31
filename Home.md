@@ -8,3 +8,4 @@ Welcome to the global-nomad wiki!
  - [[Search]]
  - [[Button]]
  - [[Input]]
+ - [[Card]]
