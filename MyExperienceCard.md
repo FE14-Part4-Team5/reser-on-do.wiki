@@ -27,6 +27,20 @@
 
 ---
 ## 🖥️ 사용예시
+
+모바일 기준 카드
+
+<img width="291" alt="스크린샷 2025-06-01 오전 1 42 52" src="https://github.com/user-attachments/assets/2154f102-093f-40e7-8659-895300aa99e2" />
+
+태블릿 기준 카드
+
+<img width="426" alt="스크린샷 2025-06-01 오전 1 42 32" src="https://github.com/user-attachments/assets/07b85062-c2d9-422d-9040-80b380c8a0df" />
+
+피시 기준 카드
+
+<img width="575" alt="스크린샷 2025-06-01 오전 1 42 16" src="https://github.com/user-attachments/assets/982d06d4-bdc6-4243-9067-a030472947bd" />
+
+
 ```tsx
 <MyExperienceCard
   bannerImageUrl={mockActivity.bannerImageUrl}
