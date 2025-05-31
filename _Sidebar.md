@@ -1,6 +1,6 @@
-# 📚 Wiki Navigation
-
+🏠 Home
 - [🏠 Home](Home)
+
 - Components
   - [🔘 Button](Button)
   - [💳 Card](Card)
