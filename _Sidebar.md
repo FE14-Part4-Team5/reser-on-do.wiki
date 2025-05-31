@@ -2,7 +2,7 @@
 - [🏠 Home](Home)
 
 🤟🏻 intro
-- [우리팀의 목표]()
+- [우리팀의 목표](추가예정)
 
 - Components
   - [🔘 Button](Button)
