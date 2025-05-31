@@ -29,6 +29,6 @@
 
 그래서 저는 각각의 카드 컴포넌트를 완전히 분리하기로 결정했어요.
 
-## - [[MainCard]]
-## - [[MyExperienceCard]]
-## - [[ReservationCard]]
+ - [[MainCard]]
+ - [[MyExperienceCard]]
+ - [[ReservationCard]]
