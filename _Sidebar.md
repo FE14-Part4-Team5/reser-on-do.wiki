@@ -1,6 +1,9 @@
 🏠 Home
 - [🏠 Home](Home)
 
+🤟🏻 intro
+- [우리팀의 목표]()
+
 - Components
   - [🔘 Button](Button)
   - [💳 Card](Card)
