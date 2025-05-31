@@ -3,13 +3,19 @@
 
 🤟🏻 intro
 - [우리팀의 목표](추가예정)
+- [프로젝트 소개](추가예정)
+- [기술스택 소개](추가예정)
+- [팀원 소개](추가예정)
 
-- Components
-  - [🔘 Button](Button)
-  - [💳 Card](Card)
-  - [⌨️ Input](Input)
-  - [🃏 MainCard](MainCard)
-  - [📦 Modal](Modal)
-  - [📄 Pagination](Pagination)
-  - [🔍 Search](Search)
-  - [🏷️ StateBadge](StateBadge)
+♻️ Components
+  - [Button](Button)
+  - [Card](Card)
+  - [Input](Input)
+  - [MainCard](MainCard)
+  - [Modal](Modal)
+  - [Pagination](Pagination)
+  - [Search](Search)
+  - [StateBadge](StateBadge)
+
+🔫 𝐓𝐫𝐨𝐮𝐛𝐥𝐞𝐬𝐡𝐨𝐨𝐭𝐢𝐧𝐠
+ - [따닥(중복 클릭) 문제 발생](추가예정)
