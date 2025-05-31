@@ -25,9 +25,25 @@
 - 이미지의 `alt` 속성은 접근성을 고려해 `"체험 배너 - [제목]"` 형식으로 표시됩니다.
 
 ## 🖥️ 사용예시
+모바일 기준 카드 
+
+<img width="261" alt="스크린샷 2025-05-31 오후 5 29 19" src="https://github.com/user-attachments/assets/aab4f62a-1df0-418f-ac94-b4ce2f827074" />
+
+태블릿 기준 카드
+
+<img width="347" alt="스크린샷 2025-05-31 오후 5 29 55" src="https://github.com/user-attachments/assets/951e8927-ac74-4123-a7be-d11f286a1f97" />
+
+피시 기준 카드
+
+<img width="267" alt="스크린샷 2025-05-31 오후 5 30 19" src="https://github.com/user-attachments/assets/b9807194-355c-4ee3-9cad-aa9fa262e50b" />
+
+호영님이 제안해주신 텍스트 박스 위쪽 마진 제거 버전
+
+<img width="283" alt="스크린샷 2025-05-31 오후 5 32 54" src="https://github.com/user-attachments/assets/4c040420-0384-4564-abfc-d3e4c0e846af" />
+
 ```tsx
 <MainCard
-  bannerImageUrl={image}
+  bannerImageUrl={mockActivity.bannerImageUrl}
   title={mockActivity.title}
   rating={mockActivity.rating}
   reviewCount={mockActivity.reviewCount}
@@ -40,3 +56,4 @@
 
 * 위 예시는 mockActivity라는 임시 목 데이터를 기준으로 작성된 예시이며,
 실제로는 fetch 또는 API 요청을 통해 받아온 데이터를 props로 내려주어야 합니다.
+
