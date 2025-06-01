@@ -17,7 +17,7 @@ interface DropdownProps {
 ## 🔄 동작 방식
 
 - 비교적 간단한 props 전달로 사용할 수 있습니다.
-- `label`과 배열 타입의 `options`(넘겨줄 list들의 값) `onSelect`(list에서 `label`값으로 바꾸기 위한 함수)를 활용해주세요.
+- `label`과 배열 타입의 `options`(넘겨줄 list들의 값), `onSelect`(list에서 `label`값으로 바꾸기 위한 함수)를 활용해주세요.
 
 ---
 
