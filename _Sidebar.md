@@ -11,7 +11,6 @@
   - [Button](Button)
   - [Card](Card)
   - [Input](Input)
-  - [MainCard](MainCard)
   - [Modal](Modal)
   - [Pagination](Pagination)
   - [Search](Search)
