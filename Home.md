@@ -2,10 +2,10 @@ Welcome to the global-nomad wiki!
 
 ## Components
 
- - [[Pagination]]
- - [[StateBadge]]
- - [[Modal]]
- - [[Search]]
- - [[Button]]
- - [[Input]]
- - [[Card]]
+  - [Button](Button)
+  - [Card](Card)
+  - [Input](Input)
+  - [Modal](Modal)
+  - [Pagination](Pagination)
+  - [Search](Search)
+  - [StateBadge](StateBadge)
