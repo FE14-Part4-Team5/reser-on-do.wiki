@@ -9,3 +9,4 @@ Welcome to the global-nomad wiki!
   - [Pagination](Pagination)
   - [Search](Search)
   - [StateBadge](StateBadge)
+  - [Dropdown](Dropdown)
