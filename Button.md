@@ -6,14 +6,14 @@
 
 ## ✅ Props
 ```tsx
-interface ButtonProps {
+interface ButtonProps extends React.ButtonHTMLAttributes<HTMLButtonElement> {
   children: React.ReactNode;
   icon?: React.ReactNode;
   variant?: 'primary' | 'secondary' | 'tertiary' | 'ghost' | 'filter-white' | 'filter-black';
   padding?: string;
   isActive?: boolean;
   className?: string;
-  onClick?: () => void;
+  marginRight?: string;
 }
 ```
 ---
@@ -45,6 +45,7 @@ interface ButtonProps {
          />
        }
        padding="0.5rem 1.5rem"
+       marginRight="0.6rem"
      >
        이미지 아이콘
      </Button>
