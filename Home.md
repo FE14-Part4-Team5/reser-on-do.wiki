@@ -1,18 +1,17 @@
 Welcome to the global-nomad wiki!
 
 ## Components
-
   - [Button](Button)
-  - [Card](Card)
-  - [Input](Input)
-  - [Modal](Modal)
-  - [Pagination](Pagination)
   - [Search](Search)
-  - [StateBadge](StateBadge)
+  - [Input](Input)
   - [Dropdown](Dropdown)
+  - [Modal](Modal)
+  - [Card](Card)
+  - [StateBadge](StateBadge)
+  - [SideNavigation](SideNavigation)
+  - [Pagination](Pagination)
   - [CalendarSection](CalendarSection)
   - [Reservation](Reservation)
   - [ReservationFooter](ReservationFooter)
-  - [SideNavigation](SideNavigation)
 
 
