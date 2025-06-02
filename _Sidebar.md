@@ -8,16 +8,32 @@
 - [팀원 소개](추가예정)
 
 ♻️ Components
+
+-지훈
   - [Button](Button)
-  - [Card](Card)
-  - [Input](Input)
-  - [Modal](Modal)
-  - [Pagination](Pagination)
   - [Search](Search)
+  - [Input](Input)
+
+-호영
+  - [Modal](Modal)
+
+-지원
+
+-권진
+  - [Card](Card)
   - [StateBadge](StateBadge)
+
+-수민
+  - [Pagination](Pagination)
   - [CalendarSection](CalendarSection)
   - [Reservation](Reservation)
   - [ReservationFooter](ReservationFooter)
+
+
+
+
+
+
 
 🔫 𝐓𝐫𝐨𝐮𝐛𝐥𝐞𝐬𝐡𝐨𝐨𝐭𝐢𝐧𝐠
  - [예시: 따닥(중복 클릭) 문제 발생](추가예정)
