@@ -36,6 +36,7 @@ interface SearchProps {
     </div>
   );
 />
+```
 
 ## etc.
 ### 문제 1. 구조에 대한 어려움
