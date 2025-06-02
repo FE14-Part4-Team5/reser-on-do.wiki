@@ -30,7 +30,7 @@
   `768px`, `1200px` 기준으로 미디어 쿼리를 적용하여 UI 구조 및 여백 등이 달라집니다.
 
 ---
-## 사용 예시
+## 🧾 사용 예시
 <img src="https://github.com/user-attachments/assets/6e897a6b-f98a-451a-9d3c-790850da26b7" width="350px"/>
 
 ```tsx
