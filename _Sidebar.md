@@ -15,6 +15,9 @@
   - [Pagination](Pagination)
   - [Search](Search)
   - [StateBadge](StateBadge)
+  - [CalendarSection](CalendarSection)
+  - [Reservation](Reservation)
+  - [ReservationFooter](ReservationFooter)
 
 🔫 𝐓𝐫𝐨𝐮𝐛𝐥𝐞𝐬𝐡𝐨𝐨𝐭𝐢𝐧𝐠
  - [예시: 따닥(중복 클릭) 문제 발생](추가예정)
