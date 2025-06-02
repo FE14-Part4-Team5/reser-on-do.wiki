@@ -15,6 +15,7 @@
   - [Card](Card)
   - [StateBadge](StateBadge)
   - [SideNavigation](SideNavigation)
+  - [SideNavigation](SideNavigation)
   - [Pagination](Pagination)
   - [CalendarSection](CalendarSection)
   - [Reservation](Reservation)
