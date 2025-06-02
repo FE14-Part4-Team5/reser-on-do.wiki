@@ -11,6 +11,7 @@
   - [Button](Button)
   - [Search](Search)
   - [Input](Input)
+  - [Dropdown](Dropdown)
   - [Modal](Modal)
   - [Card](Card)
   - [StateBadge](StateBadge)
