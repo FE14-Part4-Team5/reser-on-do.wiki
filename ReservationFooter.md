@@ -36,9 +36,9 @@
             selectedDate={new Date('2025-06-08')}
             selectedTime={{
               id: 3,
-              date: '2025-06-02',
+              date: '2025-06-08',
               startTime: '14:00',
-              endTime: '15:30',
+              endTime: '15:00',
             }}
             onClickDateSelect={handleDateSelect}
             onClickReserve={handleReserve}
