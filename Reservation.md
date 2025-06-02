@@ -28,3 +28,28 @@
   `768px`, `1200px` 기준으로 미디어 쿼리를 적용하여 UI 구조 및 여백 등이 달라집니다.
 
 ---
+## 🧾 사용예시
+### PC
+<img src="https://github.com/user-attachments/assets/7d06488e-9c8f-471e-bb9f-8eef9862eeea" width="410px"/>
+
+### Tablet
+<img src="https://github.com/user-attachments/assets/72dbf08c-e6b2-4d74-8bc9-cd119984ed8f" width="684px"/>
+
+### Mobile
+<img src="https://github.com/user-attachments/assets/d9e18783-5848-4d2b-92d5-ff5235ef7330" width="375px"/>
+
+```tsx
+<Reservation
+          price={1000}
+          schedules={[
+            { id: 1, date: '2025-06-08', startTime: '14:00', endTime: '15:00' },
+            { id: 2, date: '2025-06-11', startTime: '13:00', endTime: '14:00' },
+            { id: 3, date: '2025-06-11', startTime: '14:00', endTime: '15:00' },
+            { id: 4, date: '2025-06-20', startTime: '13:00', endTime: '14:00' },         
+          ]}
+          onReserve={() => {
+            console.log('예약하기 버튼이 눌렸습니다!');
+            alert('임시 예약 함수 호출됨');
+          }}
+        />
+`
