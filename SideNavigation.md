@@ -35,6 +35,8 @@
 
 https://github.com/user-attachments/assets/ed1b71a0-8538-4c44-b155-a4ed1b81d3af
 
+https://github.com/user-attachments/assets/dffa899b-422c-4e8a-8275-21d14469bf2a
+
 
 ```tsx
 <SideNavigation
