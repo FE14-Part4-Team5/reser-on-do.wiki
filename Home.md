@@ -10,3 +10,8 @@ Welcome to the global-nomad wiki!
   - [Search](Search)
   - [StateBadge](StateBadge)
   - [Dropdown](Dropdown)
+  - [CalendarSection](CalendarSection)
+  - [Reservation](Reservation)
+  - [ReservationFooter](ReservationFooter)
+
+
