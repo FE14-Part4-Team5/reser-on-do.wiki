@@ -25,4 +25,22 @@
 - 예약 버튼을 클릭하면 `onClickReserve` 콜백이 실행됩니다.
 
 ---
+## 사용 예시
+<img src="https://github.com/user-attachments/assets/5be54a61-5c66-4abc-97d5-8f5bbb77a14d" width="744px"/>
+<img src="https://github.com/user-attachments/assets/9640a7da-b81c-40e9-8383-b7b49e0c5709" width="744px"/>
 
+```tsx
+<ReservationFooter
+            price={1000}
+            headCount={1}
+            selectedDate={new Date('2025-06-08')}
+            selectedTime={{
+              id: 3,
+              date: '2025-06-02',
+              startTime: '14:00',
+              endTime: '15:30',
+            }}
+            onClickDateSelect={handleDateSelect}
+            onClickReserve={handleReserve}
+          />
+```
