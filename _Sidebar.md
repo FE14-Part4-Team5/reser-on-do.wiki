@@ -22,6 +22,7 @@
 -권진
   - [Card](Card)
   - [StateBadge](StateBadge)
+  - [SideNavigation](SideNavigation)
 
 -수민
   - [Pagination](Pagination)
