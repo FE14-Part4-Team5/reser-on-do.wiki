@@ -8,23 +8,13 @@
 - [팀원 소개](추가예정)
 
 ♻️ Components
-
--지훈
   - [Button](Button)
   - [Search](Search)
   - [Input](Input)
-
--호영
   - [Modal](Modal)
-
--지원
-
--권진
   - [Card](Card)
   - [StateBadge](StateBadge)
   - [SideNavigation](SideNavigation)
-
--수민
   - [Pagination](Pagination)
   - [CalendarSection](CalendarSection)
   - [Reservation](Reservation)
