@@ -24,7 +24,6 @@ interface ButtonProps extends React.ButtonHTMLAttributes<HTMLButtonElement> {
 - `isActive`가 `false`일 경우 버튼은 `disabled` 처리되어 클릭이 불가능하며, 스타일도 비활성화 상태로 변경됩니다.
 - `isActive`가 `true`일 경우 버튼은 활성 상태로 표시되고, `variant`에 맞는 스타일이 적용됩니다.
 - `icon` prop이 존재하면 버튼 내 아이콘이 텍스트 왼쪽에 함께 렌더링됩니다.
-- `padding` prop으로 버튼 내부 여백을 커스터마이징할 수 있습니다.
 - `className`으로 추가 스타일링 및 레이아웃 조절이 가능합니다. `text color`나 `gap` 등은 유동적인 색 지정이나 추후 반응형을 고려하여 `className`으로 확장하게끔 설계 하였습니다.
 
 ---
@@ -51,7 +50,8 @@ interface ButtonProps extends React.ButtonHTMLAttributes<HTMLButtonElement> {
      </Button>
 />
 
-
+## etc. 
+2025 06 05 - 반응형 작업을 하다보니 padding을 props로 전달해주는 방식을 사용하면 `!important`를 사용해서 강제로 css 적용 순위를 올려야 한다고 합니다. 그래서 css를 className으로 관리 하는 방식이 권장 사항이라고 하네요..! 그래서 padding props를 제거 했습니다!
 
 
 
