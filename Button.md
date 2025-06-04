@@ -49,6 +49,7 @@ interface ButtonProps extends React.ButtonHTMLAttributes<HTMLButtonElement> {
        이미지 아이콘
      </Button>
 />
+```
 
 ## etc. 
 2025 06 05 - 반응형 작업을 하다보니 padding을 props로 전달해주는 방식을 사용하면 `!important`를 사용해서 강제로 css 적용 순위를 올려야 한다고 합니다. 그래서 css를 className으로 관리 하는 방식이 권장 사항이라고 하네요..! 그래서 padding props를 제거 했습니다!
