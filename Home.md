@@ -13,5 +13,6 @@ Welcome to the global-nomad wiki!
   - [CalendarSection](CalendarSection)
   - [Reservation](Reservation)
   - [ReservationFooter](ReservationFooter)
+  - [Toast](Toast)
 
 
