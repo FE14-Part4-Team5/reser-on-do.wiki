@@ -1,7 +1,7 @@
 Welcome to the global-nomad wiki!
 
 ## 팀원 소개
-  - [🔗 wiki 팀원소개 바로가기]()
+  - [🔗 wiki 팀원소개 바로가기](팀원소개)
 
 ## Components
   - [Button](Button)
