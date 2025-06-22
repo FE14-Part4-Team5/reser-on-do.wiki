@@ -34,3 +34,33 @@ interface ModalProps {
 
 ![모달3](https://github.com/user-attachments/assets/79c2ffa5-f9bf-4a2f-9eec-cd8dc8f7a319)
 
+```typescript
+// 세 모달을 렌더링하는 컴포넌트
+export const ModalContainer = () => {
+  const [isFirstModalOpen, setIsFirstModalOpen] = useState(true);
+  const [isSecondModalOpen, setIsSecondModalOpen] = useState(true);
+  const [isThirdModalOpen, setIsThirdModalOpen] = useState(true);
+
+  return (
+    <div>
+      <Modal isOpen={isFirstModalOpen} onClose={() => setIsFirstModalOpen(false)}>
+        <h2></h2>
+      </Modal>
+
+      <Modal
+        isOpen={isSecondModalOpen}
+        onClose={() => setIsSecondModalOpen(false)}
+        isSecondary={true}
+      >
+        <img src={WarningIcon} className={styles.warningIcon} alt="warning" />
+      </Modal>
+
+      <Modal isOpen={isThirdModalOpen} onClose={() => setIsThirdModalOpen(false)} isThird={true}>
+        <h2></h2>
+      </Modal>
+    </div>
+  );
+};
+
+export default Modal;
+```
