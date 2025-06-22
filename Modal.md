@@ -14,15 +14,19 @@ interface ModalProps {
   onActionClick?: (payload?: { rating: number; content: string }) => void; // '작성하기'/'취소하기' 버튼 누를 때 호출
 }
 ```
-- isThird 모달에서는 { rating, content } 형태의 payload가 전달됩니다.
 - isSecondary 모달에서는 인자 없이 호출됩니다
+- isThird 모달에서는 { rating, content } 형태의 payload가 전달됩니다.
 
 
 
 ***
 ## 🔄 동작 방식
+* 첫 번째 모달은 단순 알림 모달입니다. 확인 버튼을 누르면 사라집니다.
+* 두 번째 모달은 두 개의 버튼이 있는데, 왼쪽은 '아니오' 버튼으로 누르면 모달창이 사라지고, 
+오른쪽 버튼은 삭제나 취소 버튼으로 누르면 그 기능이 동작합니다.
+* 두 번째 모달의 아이콘과 세 번째 모달의 별 아이콘은 SVG 아이콘으로 커스터마이징되어 있습니다.
 * 별점 클릭은 `isactive` `activeon`과 `activeoff`로 활성화, 비활성화할 수 있습니다.
-* 두 번째 창의 아이콘과 세 번째 창의 별 아이콘은 SVG 아이콘으로 커스터마이징되어 있습니다. (제일 먼저 화면에 표시되는 게 세 번째 입니다.)
+* 세 번째 모달의 작성하기 버튼을 누르면 detail 페이지에 별점과 내용이 기록됩니다.
 
 ![모달1](https://github.com/user-attachments/assets/2be7a27e-8ae8-4fdc-b76b-4a929b606ff3)
 
