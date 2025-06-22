@@ -26,7 +26,7 @@ interface ModalProps {
 오른쪽 버튼의 삭제나 취소 버튼을 누르면 그 기능이 동작합니다.
 * 두 번째 모달의 아이콘과 세 번째 모달의 별 아이콘은 SVG 아이콘으로 커스터마이징되어 있습니다.
 * 별점 클릭은 `isactive` `activeon`과 `activeoff`로 활성화, 비활성화할 수 있습니다.
-* 세 번째 모달은 별점 작성 모달입니다. 의 작성하기 버튼을 누르면 detail 페이지에 별점과 내용이 기록됩니다.
+* 세 번째 모달은 별점 작성 모달입니다. 아래 작성하기 버튼을 누르면 detail 페이지에 별점과 내용이 기록됩니다.
 
 ![모달1](https://github.com/user-attachments/assets/2be7a27e-8ae8-4fdc-b76b-4a929b606ff3)
 
