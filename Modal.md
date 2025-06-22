@@ -23,11 +23,10 @@ interface ModalProps {
 ## 🔄 동작 방식
 * 별점 클릭은 `isactive` `activeon`과 `activeoff`로 활성화, 비활성화할 수 있습니다.
 * 두 번째 창의 아이콘과 세 번째 창의 별 아이콘은 SVG 아이콘으로 커스터마이징되어 있습니다. (제일 먼저 화면에 표시되는 게 세 번째 입니다.)
-```typescript 
-if (!isOpen) return null; // 모달이 열려 있지 않으면 아무 것도 렌더링하지 않음.
-``` 
-```typescript
-<div className={styles.modalOverlay} onClick={onClose}>
-  <div onClick={e => e.stopPropagation()}> 
-// 오버레이를 클릭하면 닫히지만 모달 본체는 클릭 이벤트를 stipPropagation()으로 막아 닫히지 않도록 함.
-```
+
+![모달1](https://github.com/user-attachments/assets/2be7a27e-8ae8-4fdc-b76b-4a929b606ff3)
+
+![모달2](https://github.com/user-attachments/assets/8b6b2380-c93e-4a60-9971-9d05d296c7aa)
+
+![모달3](https://github.com/user-attachments/assets/79c2ffa5-f9bf-4a2f-9eec-cd8dc8f7a319)
+
