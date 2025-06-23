@@ -80,8 +80,7 @@ React의 ErrorBoundary는 **렌더링 중 동기 에러**만 감지합니다.
 | 로딩 중     | `throw Promise` → Suspense fallback 호출       |
 | 에러 발생   | `throw Error` → ErrorBoundary fallback 전달     |
 
-이 방식은 React에서 기본적으로 감지할 수 없는 **비동기 에러**를  
-React의 구조적 흐름(Suspense, ErrorBoundary)으로 끌어와 처리하게 합니다.
+useSuspenseQuery()는 fetch 실패 시 내부적으로 에러를 던지기 때문에, React의 Suspense와 ErrorBoundary를 통해 비동기 에러까지 일관된 방식으로 처리할 수 있습니다.
 
 > 단순히 상태 분기를 줄이는 것 이상의 의미를 가집니다.
 
