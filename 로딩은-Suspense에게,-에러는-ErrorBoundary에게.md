@@ -159,7 +159,7 @@ const { data } = useSuspenseQuery({
 * ✅ 사용자 중심의 에러 복구 흐름 제공
 * ✅ 쿼리 로직 외부화로 컴포넌트 역할 명확화
 
-React Query v5의 철학에 맞게 React 앱의 상태 흐름을 더 견고하게 만들 수 있다.
+React Query v5에 맞게 React 앱의 상태 흐름을 더 견고하게 만들 수 있다.
 
 ---
 
