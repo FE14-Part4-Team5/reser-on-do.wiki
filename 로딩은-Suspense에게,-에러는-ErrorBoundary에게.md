@@ -29,6 +29,7 @@ React 페이지를 구성하면서 다음과 같은 문제가 반복되었다:
 
 TanStack Query v5에서는 `useQuery` + `suspense: true` 방식 대신 다음 전용 훅 사용이 권장된다:
 
+ex)
 ```tsx
 useSuspenseQuery()
 useSuspenseInfiniteQuery()
