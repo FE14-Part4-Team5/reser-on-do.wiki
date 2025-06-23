@@ -87,10 +87,12 @@ React의 구조적 흐름(Suspense, ErrorBoundary)으로 끌어와 처리하게 
 
 ---
 
-## 🔁 쿼리 재시도 흐름도 포함
+## 🔁 쿼리 재시도
 
 `ErrorBoundary` fallback UI에서 `resetErrorBoundary()`를 호출하면  
 컴포넌트가 리마운트되며 동일한 queryKey로 쿼리를 다시 실행합니다.
+
+우리 팀은 fallback UI 내에 다시 시도 버튼을 두고 resetErrorBoundary() 호출 시 해당 쿼리를 다시 시도하게 할 수 있도록 적용했습니다.
 
 ```tsx
 const ErrorUI = ({
@@ -102,7 +104,7 @@ const ErrorUI = ({
 }) => {
   return (
     <div>
-      <p>{error.message}</p>
+      ...
       <button onClick={resetErrorBoundary}>다시 시도</button>
     </div>
   );
