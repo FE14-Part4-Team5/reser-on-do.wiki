@@ -137,22 +137,23 @@ return <Component data={data} />;
 라우터:
 
 ```tsx
-<ErrorBoundary FallbackComponent={ErrorUI}>
-  <Suspense fallback={<LoadingUI />}>
-    <MainPage />
-  </Suspense>
-</ErrorBoundary>
+ <ErrorBoundary FallbackComponent={ErrorUI}>
+   <Suspense fallback={<MyProfileLoadingUI />}>
+     <MyProfilePage />
+   </Suspense>
+  </ErrorBoundary>
 ```
 
 쿼리 훅:
 
 ```tsx
-const { data } = useSuspenseQuery({
-  queryKey: ['activities'],
-  queryFn: getActivities,
-});
+export const useMyProfileQuery = () => {
+  return useSuspenseQuery<GetMeResponse>({
+    queryKey: ['myProfile'],
+    queryFn: () => usersService.getMe(),
+  });
+};
 ```
-
 - 상태 처리를 외부에 위임  
 - UI 구성에만 집중 가능
 
