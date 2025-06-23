@@ -28,12 +28,6 @@ interface ModalProps {
 * 별점 클릭은 `isactive` `activeon`과 `activeoff`로 활성화, 비활성화할 수 있습니다.
 * 세 번째 모달은 별점 작성 모달입니다. 아래 작성하기 버튼을 누르면 detail 페이지에 별점과 내용이 기록됩니다.
 
-![모달1](https://github.com/user-attachments/assets/2be7a27e-8ae8-4fdc-b76b-4a929b606ff3)
-
-![모달2](https://github.com/user-attachments/assets/8b6b2380-c93e-4a60-9971-9d05d296c7aa)
-
-![모달3](https://github.com/user-attachments/assets/79c2ffa5-f9bf-4a2f-9eec-cd8dc8f7a319)
-
 ```typescript
 // 세 모달을 렌더링하는 컴포넌트
 export const ModalContainer = () => {
@@ -64,3 +58,11 @@ export const ModalContainer = () => {
 
 export default Modal;
 ```
+
+***
+## ⚙ 사용 예시
+![모달1](https://github.com/user-attachments/assets/2be7a27e-8ae8-4fdc-b76b-4a929b606ff3)
+
+![모달2](https://github.com/user-attachments/assets/8b6b2380-c93e-4a60-9971-9d05d296c7aa)
+
+![모달3](https://github.com/user-attachments/assets/79c2ffa5-f9bf-4a2f-9eec-cd8dc8f7a319)
