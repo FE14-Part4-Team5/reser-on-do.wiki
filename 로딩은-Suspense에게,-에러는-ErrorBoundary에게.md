@@ -187,3 +187,4 @@ export const useMyProfileQuery = () => {
 - [React 공식 문서: Error Boundaries](https://ko.legacy.reactjs.org/docs/error-boundaries.html)
 - [TanStack 공식 문서: useSuspenseQuery](https://tanstack.com/query/latest/docs/framework/react/reference/useSuspenseQuery)
 - [React 공식 문서: Suspense](https://reactjs.org/docs/concurrent-mode-suspense.html)
+- [suspense](https://ko.react.dev/reference/react/Suspense)
