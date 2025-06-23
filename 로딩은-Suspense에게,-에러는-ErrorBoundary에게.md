@@ -149,7 +149,7 @@ const { data } = useSuspenseQuery({
 
 ---
 
-## 📌 최종 요약
+## 📌 정리
 
 > Suspense + ErrorBoundary + useSuspenseQuery 조합은 단순한 기술 선택이 아닌,
 > **React에서의 상태 흐름을 구조화하는 전략적 선택**이다.
