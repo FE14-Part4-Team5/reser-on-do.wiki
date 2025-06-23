@@ -22,6 +22,6 @@ Components
   - [ReservationFooter](ReservationFooter)
   - [Toast](Toast)
 
-Tach Sharing
+Tech Sharing
 - [우리가 Next.js를 사용하지 않은 이유](우리가%20Next.js를%20사용하지%20않은%20이유)
 - [카카오 들어가기 어렵다](카카오%20들어가기%20어렵다)
