@@ -183,7 +183,6 @@ export const useMyProfileQuery = () => {
 ---
 
 ## 📚 참고 자료
-
-- [React 공식 문서: Error Boundaries](https://ko.legacy.reactjs.org/docs/error-boundaries.html)
+- [React 공식 문서: Error Boundaries](https://ko.react.dev/reference/react/Component#catching-rendering-errors-with-an-error-boundary)
 - [TanStack 공식 문서: useSuspenseQuery](https://tanstack.com/query/latest/docs/framework/react/reference/useSuspenseQuery)
 - [React 공식 문서: suspense](https://ko.react.dev/reference/react/Suspense)
